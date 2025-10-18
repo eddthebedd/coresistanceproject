@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env/
+.DS_Store
+ts_outputs*/**
+*_readout/**
+monthly_outputs/**
+cluster_outputs/**
+*.xlsx
+*.csv
+*.docx
+*.pdf
